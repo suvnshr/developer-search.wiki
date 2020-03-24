@@ -1,8 +1,3 @@
-Welcome to the developer-search wiki!
-
-
-# Project Setup
-
 Run the following commands to run *developer-search* on your system.
 
 
