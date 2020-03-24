@@ -1,5 +1,3 @@
-# About the Project
-
 DevXplore uses [Materialize CSS](https://materializecss.com/) as its CSS library, [Django](https://www.djangoproject.com/) as its web framework, [Google custom search](https://developers.google.com/custom-search) for search.
 
 Further in this wiki, we will explain to you how we have implemented the above technologies in our project.
