@@ -19,8 +19,9 @@ Run the following commands to run *developer-search* on your system.
 
 - Copy the generated secret key to `.env` file in the following format: `SECRET_KEY=<your-generated-secret-key-here>`.
 
-- Now for the Google Custom search to work you need to set up a Google custom search engine. Go to [cse.google.com](cse.google.com).
-
+- Now for the Google Custom search to work you need to set up a Google custom search engine. 
+   
+   `+ Go to [cse.google.com](cse.google.com).
    + Click `Add` to create a new custom search engine.
    + Add `google.com` in **Sites to Search** input field.
    + Give a name to your search engine and click **Create**.
@@ -36,7 +37,7 @@ Run the following commands to run *developer-search* on your system.
    + From the **Search or create project** select `Create a new project`. 
    + Type a name for your project and click **Next**.
    + Copy the API key shown to you.
-   + Copy the API key to `.env` file in the following format: `API_KEY=<your-api-key-here>  
+   + Copy the API key to `.env` file in the following format: `API_KEY=<your-api-key-here>`
    + Woah ! We have setup the google custom search for our project.
 
 - Now for the final touches go back to the directory in the terminal where you cloned the project.
