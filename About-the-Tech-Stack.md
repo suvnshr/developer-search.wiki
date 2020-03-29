@@ -15,9 +15,9 @@ Important files:
 
 - `search/helpers.py`: contains some helper functions which help in searching the web using google custom search.
 
-- `search/templates/search/base.html`: contains the link to Materialize CSS stylesheets and the local stylesheets.
+- `search/templates/search/base.html`: The base HTML file for the project, it contains the link to Materialize CSS stylesheets and the local stylesheets.
 
-- `search/templates/search/index.html`: extends `base.html, contains the search form and the search results container.
+- `search/templates/search/index.html`: extends `base.html` and contains the search form and the search results container.
 
 - `static/index.js`: contains all the custom JS and initializations required by Materialize CSS.
 
