@@ -21,7 +21,7 @@ Run the following commands to run *developer-search* on your system.
 
 - Now for the Google Custom search to work you need to set up a Google custom search engine. 
    
-   `+ Go to [cse.google.com](cse.google.com).
+   + Go to [cse.google.com](cse.google.com).
    + Click `Add` to create a new custom search engine.
    + Add `google.com` in **Sites to Search** input field.
    + Give a name to your search engine and click **Create**.
