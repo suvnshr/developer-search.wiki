@@ -1,7 +1,8 @@
 Run the following commands to run *developer-search* on your system.
 
+- Fork this repository.
 
-- Clone the repository:
+- Clone your forked repository:
 `git clone https://github.com/suvansh-rana/developer-search.git`
 
 
