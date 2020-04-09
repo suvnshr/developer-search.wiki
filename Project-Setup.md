@@ -53,6 +53,10 @@ Run the following commands to run *developer-search* on your system.
 *open `http://localhost:8000` in your browser*
 
 - Done! you have successfully set up the project.
+
+- Once you have set up the project, then you can start making changes and committing them to your forked repository.
+
+- If you think your changes are suitable enough to be merged in the `master` branch of the main repository, you can submit a pull request.
 ***
 
 
