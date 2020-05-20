@@ -1,6 +1,6 @@
 Run the following commands to run *developer-search* on your system.
 
-- Fork this repository.
+- Fork the `dev` branch of this repository.
 
 - Clone your forked repository:
 `git clone <url-of-your-forked-repo.git>`
