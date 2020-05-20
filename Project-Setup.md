@@ -30,7 +30,7 @@ Run the following commands to run *developer-search* on your system.
       + `Image Search:` **OFF**
       + `SafeSearch:` **ON**
       + `Search the entire web:` **ON**
-      +  In `Restrict Pages using Knowledge Graph Entities` section **add** `Software Developer`, `Programming Language`, `Software engineering`, `Computer`, `Computer Science`.
+      +  In `Restrict Pages using Knowledge Graph Entities` section **add** `Computer`, `Computer Science`, `Technology`, `Software Developer`, `Programming Language`.
    + From this page copy **Search Engine ID**.
    + Copy the search engine ID to `.env` file in the following format: `CSE_KEY=<your-search-engine-id-here>`
    + Now for the API keys, go [here](https://developers.google.com/custom-search/v1/introduction#identify_your_application_to_google_with_api_key). 
